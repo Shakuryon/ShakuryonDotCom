@@ -1,521 +1,124 @@
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Shakuryon | Select Your Shak</title>
-
-    <meta name="description" content="Choose your Shakuryon — Voice Actor, Website Designer, or discover a locked talent.">
-
-    <!-- Heading Font -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap">
-
-    <!-- Body Font -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
-
-    <!-- Tertiary Font -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
-
-    <!-- SoulCalibur Inspired Font -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap">
-
-    <!-- Styles -->
-    <link rel="stylesheet" href="styles.css">
-
-    <!-- Miscellaneous -->
-    <link rel="icon" href="assets/s_logo.png">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shakuryon | Voice Actor and Website Designer</title>
+  <meta name="description" content="Meet Shakuryon Steward. Pick Voice Actor Shak, ShakurWebsites, or just talk to Shak.">
+  <link rel="icon" href="ShakuryonVoiceActing/assets/s_logo.png">
+  <link rel="preload" href="home/fonts/dela-gothic-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="home/home.css">
+  <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('loading')</script>
 </head>
-
-
 <body>
+  <div class="screen" aria-hidden="true"></div>
+  <div class="burst" aria-hidden="true"></div>
 
-    <!-- ======================================= -->
-    <!-- ==== AMBIENT BACKGROUND ==== -->
-    <!-- ======================================= -->
+  <header class="top">
+    <img src="ShakuryonVoiceActing/assets/Shak-Logo.png" alt="Shakuryon" class="logo">
+    <span class="osd" aria-hidden="true">CH 09</span>
+  </header>
 
-    <div id="backgroundSection" aria-hidden="true">
+  <main>
+    <!-- 1. The head. Its top pops open and the choices come out. -->
+    <section class="hero" aria-labelledby="name">
+      <h1 id="name">SHAKURYON</h1>
+      <p class="sr">Voice actor, website designer and charcoal artist. Choose what you came for.</p>
 
-        <div class="star-field">
-            <span class="star star-one">✦</span>
-            <span class="star star-two">✧</span>
-            <span class="star star-three">✦</span>
-            <span class="star star-four">·</span>
-            <span class="star star-five">✧</span>
-            <span class="star star-six">✦</span>
-            <span class="star star-seven">·</span>
-            <span class="star star-eight">✧</span>
+      <div class="stage" id="stage">
+        <div class="hole" style="left:9.185%;top:24.995%;width:82.667%;height:12.55%"></div>
+        <img class="lid" src="home/lid.webp" alt="">
+        <nav aria-label="Choose your Shak">
+          <a class="pick mic" data-pick="voice" data-leave href="ShakuryonVoiceActing/" aria-label="Voice Actor Shak" aria-describedby="card-voice"><svg viewBox="0 0 120 210" aria-hidden="true"><g fill="#fff" stroke="#fff" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"><g   stroke-linejoin="round"><path d="M44 104h32l-5 90q-11 9-22 0z" /><rect x="38" y="94" width="44" height="18" rx="7" /><rect x="24" y="8" width="72" height="92" rx="36" /></g></g><g stroke="#061963" stroke-width="6" stroke-linejoin="round"><path d="M44 104h32l-5 90q-11 9-22 0z" fill="#3DB9FF"/><rect x="38" y="94" width="44" height="18" rx="7" fill="#061963"/><rect x="24" y="8" width="72" height="92" rx="36" fill="#eef5ff"/></g><path d="M38 34h44M29 52h62M30 70h60M60 12v84M43 20v72M77 20v72" stroke="#9fb6e0" stroke-width="3" fill="none"/><path d="M40 26q-9 16-6 38" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M53 122l-3 56" stroke="#c9ecff" stroke-width="6" stroke-linecap="round"/></svg></a>
+          <a class="pick code" data-pick="web" data-leave href="ShakurWebsites/public/" aria-label="ShakurWebsites" aria-describedby="card-web"><svg viewBox="0 0 190 190" aria-hidden="true"><g fill="#fff" stroke="#fff" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"><g   stroke-linejoin="round"><rect x="6" y="6" width="178" height="178" rx="18" /><path d="M6 46V24A18 18 0 0 1 24 6h142a18 18 0 0 1 18 18v22z" /></g></g><g stroke="#061963" stroke-width="6" stroke-linejoin="round"><rect x="6" y="6" width="178" height="178" rx="18" fill="#fffbe0"/><path d="M6 46V24A18 18 0 0 1 24 6h142a18 18 0 0 1 18 18v22z" fill="#FEDE01"/></g><circle cx="29" cy="26" r="6" fill="#061963"/><circle cx="49" cy="26" r="6" fill="#061963"/><circle cx="69" cy="26" r="6" fill="#061963"/><path d="M72 72 48 95l24 23M118 72l24 23-24 23M105 64 85 126" fill="none" stroke="#061963" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <button class="pick pencil" data-pick="art" type="button" aria-label="Charcoal Artist Shak, locked" aria-describedby="card-art"><svg viewBox="0 0 104 230" aria-hidden="true"><g fill="#fff" stroke="#fff" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"><g   stroke-linejoin="round"><path d="M15 72h40v138a8 8 0 0 1-8 8H23a8 8 0 0 1-8-8z" /><path d="M15 72 35 10l20 62z" /><path d="M35 10 25 40q10 6 20 0z" /><path d="M15 190h40" /></g><circle cx="68" cy="116" r="27"/></g><g stroke="#061963" stroke-width="6" stroke-linejoin="round"><path d="M15 72h40v138a8 8 0 0 1-8 8H23a8 8 0 0 1-8-8z" fill="#D12120"/><path d="M15 72 35 10l20 62z" fill="#f3d6ab"/><path d="M35 10 25 40q10 6 20 0z" fill="#1c1c22"/><path d="M15 190h40" fill="none"/></g><path d="M27 84v94" stroke="#ff7a70" stroke-width="6" stroke-linecap="round"/><g transform="translate(68 116)"><circle r="27" fill="#fff" stroke="#061963" stroke-width="6"/><rect x="-12" y="-4" width="24" height="19" rx="4" fill="#061963"/><path d="M-7-4v-6a7 7 0 0 1 14 0v6" fill="none" stroke="#061963" stroke-width="5"/></g></svg></button>
+          <a class="pick talk" data-pick="talk" href="#talk" aria-label="Just talk to Shak" aria-describedby="card-talk"><svg viewBox="0 0 180 142" aria-hidden="true"><g fill="#fff" stroke="#fff" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"><g   stroke-linejoin="round"><path d="M30 8h120a22 22 0 0 1 22 22v52a22 22 0 0 1-22 22H76l-44 32 8-32H30A22 22 0 0 1 8 82V30A22 22 0 0 1 30 8z" /></g></g><g stroke="#061963" stroke-width="6" stroke-linejoin="round"><path d="M30 8h120a22 22 0 0 1 22 22v52a22 22 0 0 1-22 22H76l-44 32 8-32H30A22 22 0 0 1 8 82V30A22 22 0 0 1 30 8z" fill="#5DFB86"/></g><path d="M26 34q2-12 14-14" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/><circle cx="56" cy="56" r="9" fill="#061963"/><circle cx="90" cy="56" r="9" fill="#061963"/><circle cx="124" cy="56" r="9" fill="#061963"/></svg></a>
+        </nav>
+        <div class="head" id="head">
+          <div class="hit"></div>
+          <img class="bowl" src="home/bowl.webp" width="675" height="953" alt="">
+          <img class="whole" src="home/full.webp" alt="Sticker portrait of Shak in a royal blue turtleneck">
+          <img class="face" data-face="up" src="home/up.webp" alt="" style="left:8.741%;top:32.844%;width:77.037%;height:31.48%">
+          <img class="face" data-face="down" src="home/down.webp" alt="" style="left:8.741%;top:32.844%;width:77.037%;height:31.48%">
+          <img class="face" data-face="left" src="home/left.webp" alt="" style="left:8.741%;top:32.844%;width:77.037%;height:31.48%">
+          <img class="face" data-face="right" src="home/right.webp" alt="" style="left:8.741%;top:32.844%;width:77.037%;height:31.48%">
+          <img class="face" data-face="upleft" src="home/upleft.webp" alt="" style="left:8.741%;top:32.844%;width:77.037%;height:31.48%">
+          <img class="face" data-face="blink" src="home/blink.webp" alt="" style="left:8.741%;top:32.844%;width:77.037%;height:31.48%">
+          <img class="face" data-face="grin" src="home/grin.webp" alt="" style="left:8.0%;top:31.27%;width:78.519%;height:58.762%">
         </div>
+      </div>
 
-
-        <!-- ==== Floating Ambient Artifacts ==== -->
-
-        <div class="ambient-artifacts">
-
-            <span class="ambient-mic mic-one">♬</span>
-            <span class="ambient-mic mic-two">♪</span>
-            <span class="ambient-mic mic-three">♫</span>
-
-            <span class="ambient-code code-one">&lt;/&gt;</span>
-            <span class="ambient-code code-two">{ }</span>
-            <span class="ambient-code code-three">&lt;div&gt;</span>
-
-            <span class="glass-particle glass-one"></span>
-            <span class="glass-particle glass-two"></span>
-            <span class="glass-particle glass-three"></span>
-            <span class="glass-particle glass-four"></span>
-
+      <!-- The caption bar. One card shows at a time. -->
+      <div class="lower">
+        <div class="card is-on" data-card="hint">
+          <h2>Pick my brain</h2>
+          <div class="say"><p>Hover or tap what&rsquo;s popping out of my head.</p></div>
         </div>
-
-    </div>
-
-
-
-    <!-- ======================================= -->
-    <!-- ==== SELECT YOUR SHAK SECTION ==== -->
-    <!-- ======================================= -->
-
-    <main id="selectSection">
-
-        <div class="select-container">
-
-
-            <!-- ======================================= -->
-            <!-- ==== BRAND ==== -->
-            <!-- ======================================= -->
-
-            <div class="brand-container">
-
-                <img
-                    src="./ShakuryonVoiceActing/assets/Shak-Logo.png"
-                    alt="Shakuryon"
-                    class="shak-logo"
-                >
-
-            </div>
-
-
-
-            <!-- ======================================= -->
-            <!-- ==== TITLE ==== -->
-            <!-- ======================================= -->
-
-            <div class="select-heading">
-
-                <span class="select-topper">
-                    Shakuryon
-                </span>
-
-                <h1 class="select-title">
-                    SELECT YOUR SHAK
-                </h1>
-
-                <p class="select-subtitle">
-                    Choose your destination.
-                </p>
-
-            </div>
-
-
-
-            <!-- ======================================= -->
-            <!-- ==== CHARACTER SELECT ==== -->
-            <!-- ======================================= -->
-
-            <div class="shak-card-group">
-
-
-                <!-- ======================================= -->
-                <!-- ==== VOICE ACTOR SHAK ==== -->
-                <!-- ======================================= -->
-
-                <a
-                    href="./ShakuryonVoiceActing/"
-                    class="shak-card voice-card"
-                    aria-label="Select Voice Actor Shak"
-                >
-
-                    <div class="shak-card-inner">
-
-
-                        <!-- ==== Card Label ==== -->
-
-                        <div class="shak-card-label">
-
-                            <span>
-                                PLAYER 01
-                            </span>
-
-                            <span class="card-status">
-                                READY
-                            </span>
-
-                        </div>
-
-
-
-                        <!-- ==== Character Visual ==== -->
-
-                        <div class="shak-card-visual">
-
-                            <div class="character-aura"></div>
-
-                            <!-- ==== Voice Artifacts ==== -->
-
-                            <div class="card-artifacts voice-artifacts">
-
-                                <span class="voice-icon voice-mic">🎙</span>
-
-                                <span class="voice-icon voice-note note-one">♪</span>
-
-                                <span class="voice-icon voice-note note-two">♫</span>
-
-                                <span class="voice-icon voice-note note-three">♬</span>
-
-                                <span class="voice-wave wave-one"></span>
-                                <span class="voice-wave wave-two"></span>
-                                <span class="voice-wave wave-three"></span>
-
-                            </div>
-
-
-                            <img
-                                src="./firstscreenAssets/blueShak.png"
-                                alt="Shakuryon Steward dressed in his signature royal blue shirt and white tie"
-                                class="shak-character blueShak"
-                            >
-
-
-                            <!-- ==== Character Frame ==== -->
-
-                            <div class="character-frame">
-
-                                <div class="frame-corner frame-corner-one"></div>
-                                <div class="frame-corner frame-corner-two"></div>
-                                <div class="frame-corner frame-corner-three"></div>
-                                <div class="frame-corner frame-corner-four"></div>
-
-                                <span class="frame-line frame-line-one"></span>
-                                <span class="frame-line frame-line-two"></span>
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- ==== Card Information ==== -->
-
-                        <div class="shak-card-content">
-
-                            <span class="shak-card-category">
-                                VOICEOVER
-                            </span>
-
-                            <h2 class="shak-card-title">
-                                Voice Actor Shak
-                            </h2>
-
-                            <p class="shak-card-description">
-                                Narration, characters, commercials,
-                                dubbing, e-learning and more.
-                            </p>
-
-                            <span class="select-button">
-                                SELECT
-                                <span class="select-arrow">→</span>
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                </a>
-
-
-
-                <!-- ======================================= -->
-                <!-- ==== WEBSITE DESIGN SHAK ==== -->
-                <!-- ======================================= -->
-
-                <a
-                    href="./ShakurWebsites/public/"
-                    class="shak-card web-card"
-                    aria-label="Select Website Design Shak"
-                >
-
-                    <div class="shak-card-inner">
-
-
-                        <!-- ==== Card Label ==== -->
-
-                        <div class="shak-card-label">
-
-                            <span>
-                                PLAYER 02
-                            </span>
-
-                            <span class="card-status">
-                                READY
-                            </span>
-
-                        </div>
-
-
-
-                        <!-- ==== Character Visual ==== -->
-
-                        <div class="shak-card-visual">
-
-                            <div class="character-aura"></div>
-
-                            <!-- ==== Web Artifacts ==== -->
-
-                            <div class="card-artifacts web-artifacts">
-
-                                <span class="web-icon html-icon">
-                                    &lt;/&gt;
-                                </span>
-
-                                <span class="web-icon css-icon">
-                                    CSS
-                                </span>
-
-                                <span class="web-icon js-icon">
-                                    JS
-                                </span>
-
-                                <span class="web-icon code-icon">
-                                    { }
-                                </span>
-
-                                <span class="web-cursor">
-                                    ↖
-                                </span>
-
-                                <div class="browser-window">
-
-                                    <div class="browser-top">
-
-                                        <span></span>
-                                        <span></span>
-                                        <span></span>
-
-                                    </div>
-
-                                    <div class="browser-code">
-                                        &lt;design&gt;
-                                    </div>
-
-                                </div>
-
-                            </div>
-
-
-                            <img
-                                src="./firstscreenAssets/greenShak.png"
-                                alt="Shakuryon Steward dressed in his signature royal blue shirt and white tie"
-                                class="shak-character greenShak"
-                            >
-
-
-                            <!-- ==== Character Frame ==== -->
-
-                            <div class="character-frame">
-
-                                <div class="frame-corner frame-corner-one"></div>
-                                <div class="frame-corner frame-corner-two"></div>
-                                <div class="frame-corner frame-corner-three"></div>
-                                <div class="frame-corner frame-corner-four"></div>
-
-                                <span class="frame-line frame-line-one"></span>
-                                <span class="frame-line frame-line-two"></span>
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- ==== Card Information ==== -->
-
-                        <div class="shak-card-content">
-
-                            <span class="shak-card-category">
-                                WEB DEVELOPMENT
-                            </span>
-
-                            <h2 class="shak-card-title">
-                                Website Design Shak
-                            </h2>
-
-                            <p class="shak-card-description">
-                                Hand-coded websites built with HTML,
-                                CSS, JavaScript and personality.
-                            </p>
-
-                            <span class="select-button">
-                                SELECT
-                                <span class="select-arrow">→</span>
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                </a>
-
-
-
-                <!-- ======================================= -->
-                <!-- ==== CHARCOAL ARTIST SHAK ==== -->
-                <!-- ======================================= -->
-
-                <div
-                    class="shak-card charcoal-card locked-card"
-                    aria-label="Charcoal Artist Shak - Locked"
-                >
-
-                    <div class="shak-card-inner">
-
-
-                        <!-- ==== Card Label ==== -->
-
-                        <div class="shak-card-label">
-
-                            <span>
-                                PLAYER 03
-                            </span>
-
-                            <span class="card-status locked-status">
-                                LOCKED
-                            </span>
-
-                        </div>
-
-
-
-                        <!-- ==== Character Visual ==== -->
-
-                        <div class="shak-card-visual">
-
-                            <div class="character-aura"></div>
-
-
-                            <!-- ==== Charcoal Artifacts ==== -->
-
-                            <div class="card-artifacts charcoal-artifacts">
-
-                                <span class="charcoal-stroke stroke-one"></span>
-                                <span class="charcoal-stroke stroke-two"></span>
-                                <span class="charcoal-stroke stroke-three"></span>
-
-                                <span class="charcoal-pencil">
-                                    ✎
-                                </span>
-
-                                <span class="charcoal-dust dust-one"></span>
-                                <span class="charcoal-dust dust-two"></span>
-                                <span class="charcoal-dust dust-three"></span>
-
-                            </div>
-
-
-                            <img
-                                src="./firstscreenAssets/lockedShak.jpg"
-                                alt="Shakuryon Steward charcoal artist character"
-                                class="shak-character lockedShak"
-                            >
-
-
-                            <!-- ==== Lock Overlay ==== -->
-
-                            <div class="lock-overlay">
-
-                                <div class="lock-icon">
-                                    🔒
-                                </div>
-
-                                <span>
-                                    LOCKED
-                                </span>
-
-                            </div>
-
-
-                            <!-- ==== Character Frame ==== -->
-
-                            <div class="character-frame">
-
-                                <div class="frame-corner frame-corner-one"></div>
-                                <div class="frame-corner frame-corner-two"></div>
-                                <div class="frame-corner frame-corner-three"></div>
-                                <div class="frame-corner frame-corner-four"></div>
-
-                                <span class="frame-line frame-line-one"></span>
-                                <span class="frame-line frame-line-two"></span>
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- ==== Card Information ==== -->
-
-                        <div class="shak-card-content">
-
-                            <span class="shak-card-category">
-                                FINE ART
-                            </span>
-
-                            <h2 class="shak-card-title">
-                                Charcoal Artist Shak
-                            </h2>
-
-                            <p class="shak-card-description">
-                                A hidden talent waiting somewhere
-                                beyond the character select screen.
-                            </p>
-
-                            <span class="select-button locked-button">
-                                LOCKED
-                                <span class="select-arrow">🔒</span>
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-            </div>
-
-
-
-            <!-- ======================================= -->
-            <!-- ==== SELECT FOOTER ==== -->
-            <!-- ======================================= -->
-
-            <div class="select-instructions">
-                <span>
-                    © 2026 ShakurWebsites | Shakuryon Steward
-                </span>
-            </div>
-
-
+        <div class="card" data-card="voice" id="card-voice">
+          <h2>Voice Actor Shak</h2>
+          <div class="say"><p>Narration, characters, commercials, dubbing and e-learning. Step into the booth.</p><a class="go" data-leave href="ShakuryonVoiceActing/">Go to Voice Actor Shak</a></div>
         </div>
+        <div class="card" data-card="web" id="card-web">
+          <h2>ShakurWebsites</h2>
+          <div class="say"><p>Want a website built? I hand-code every one with HTML, CSS, JavaScript and personality.</p><a class="go" data-leave href="ShakurWebsites/public/">Go to ShakurWebsites</a></div>
+        </div>
+        <div class="card" data-card="art" id="card-art">
+          <h2>Charcoal Artist Shak</h2>
+          <div class="say"><p>Locked for now. The charcoal portraits open up later.</p></div>
+        </div>
+        <div class="card" data-card="talk" id="card-talk">
+          <h2>Just talk to Shak</h2>
+          <div class="say"><p>Skip the menus and send me a message.</p><a class="go" href="#talk">Write to Shak</a></div>
+        </div>
+      </div>
+    </section>
 
-    </main>
+    <!-- 2. Quote -->
+    <section class="quote" aria-labelledby="quote-title">
+      <h2 id="quote-title" class="sr">A quote I love</h2>
+      <div class="tvset">
+        <div class="sun" aria-hidden="true"></div>
+        <svg class="critter bird" viewBox="0 0 90 44" aria-hidden="true"><path d="M5 30Q24 2 45 26Q64 2 85 28"/><path d="M5 30Q22 10 45 26"/></svg>
+        <svg class="critter bee" viewBox="0 0 70 54" aria-hidden="true"><ellipse cx="36" cy="34" rx="20" ry="13"/><path d="M29 22v24M40 21v26"/><path d="M32 21C16-4 2 14 26 24M40 21C54-4 68 14 46 24"/><path d="M56 34h8"/></svg>
+        <figure class="tv">
+          <div class="glass">
+            <blockquote>
+              <!-- PASTE THE FOUR LINES HERE: replace the text inside each <p>, then delete. -->
+              <p>[ line 1 ]</p>
+              <p>[ line 2 ]</p>
+              <p>[ line 3 ]</p>
+              <p>[ line 4 ]</p>
+            </blockquote>
+            <figcaption>Daniel Johnston<cite>The Story of an Artist</cite></figcaption>
+          </div>
+          <div class="panel" aria-hidden="true"><i class="grille"></i><i class="knob"></i><i class="knob"></i><i class="led"></i></div>
+        </figure>
+      </div>
+      <p class="mine">I&rsquo;m an artist too. I make things for the joy of it, and I help other people give theirs a home.</p>
+    </section>
 
+    <!-- 3. Contact -->
+    <section class="contact" id="talk" aria-labelledby="talk-title">
+      <div class="pitch">
+        <div class="deco" aria-hidden="true"><svg viewBox="0 0 180 142" aria-hidden="true"><g fill="#fff" stroke="#fff" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"><g   stroke-linejoin="round"><path d="M30 8h120a22 22 0 0 1 22 22v52a22 22 0 0 1-22 22H76l-44 32 8-32H30A22 22 0 0 1 8 82V30A22 22 0 0 1 30 8z" /></g></g><g stroke="#061963" stroke-width="6" stroke-linejoin="round"><path d="M30 8h120a22 22 0 0 1 22 22v52a22 22 0 0 1-22 22H76l-44 32 8-32H30A22 22 0 0 1 8 82V30A22 22 0 0 1 30 8z" fill="#5DFB86"/></g><path d="M26 34q2-12 14-14" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/><circle cx="56" cy="56" r="9" fill="#061963"/><circle cx="90" cy="56" r="9" fill="#061963"/><circle cx="124" cy="56" r="9" fill="#061963"/></svg></div>
+        <h2 id="talk-title">Just talk to Shak</h2>
+        <p>A project, a role, or just hello. It all comes straight to me.</p>
+        <p class="direct">Or email <a href="mailto:shakuryonsteward@gmail.com">shakuryonsteward@gmail.com</a></p>
+      </div>
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="590be129-e2c4-44fa-a1ca-4fd38505cbe6">
+        <input type="hidden" name="subject" value="shakuryon.com: someone wants to talk to Shak">
+        <input type="checkbox" name="botcheck" class="sr" tabindex="-1" aria-hidden="true">
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Your email<input type="email" name="email" autocomplete="email" required></label>
+        <label>What&rsquo;s on your mind?<textarea name="message" rows="5" required></textarea></label>
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
 
-
+  <footer>&copy; 2026 ShakurWebsites | Shakuryon Steward</footer>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute"><filter id="charcoal"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5"/></filter></svg>
+  <script src="home/home.js"></script>
 </body>
-
 </html>
